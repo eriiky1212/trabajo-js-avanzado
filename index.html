@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inicio</title>
+
+  <!-- ENLACE AL CSS -->
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="brand">Mi Web Profesional</div>
+
+  <nav class="nav">
+    <a href="./index.html" class="active">Inicio</a>
+    <a href="./views/galeria.html">Galería</a>
+    <a href="./views/presupuesto.html">Presupuesto</a>
+    <a href="./views/contacto.html">Contacto</a>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <h2>Bienvenida</h2>
+    <p>Este sitio web es un proyecto final de JavaScript Avanzado.</p>
+  </section>
+
+  <section>
+    <h2>Servicios</h2>
+    <p>Ofrecemos soluciones web modernas y funcionales.</p>
+  </section>
+
+  <section>
+    <h2>Noticias</h2>
+    <div id="news">
+      <p>Cargando noticias…</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contacto rápido</h2>
+    <p>Escríbenos para más información.</p>
+  </section>
+  <section>
+  <h2>Noticias</h2>
+  <div id="news"></div>
+  <p id="newsStatus" aria-live="polite"></p>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 · Mi Web Profesional · Aviso legal</p>
+</footer>
+<script src="./assets/js/noticias.js" defer></script>
+
+</body>
+</html>
